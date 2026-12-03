@@ -1,6 +1,6 @@
 {
-  "refreshed_at": "2026-12-02T10:58:41.894525+00:00",
-  "as_of_date": "2026-12-02",
+  "refreshed_at": "2026-12-03T15:08:32.154264+00:00",
+  "as_of_date": "2026-12-03",
   "series": {
     "gdp": [
       {
@@ -173,19 +173,23 @@
       },
       {
         "period": "2025-07-01",
-        "value": 1.8
+        "value": 2.4
       },
       {
         "period": "2025-10-01",
-        "value": 1.8
+        "value": 2.2
       },
       {
         "period": "2026-01-01",
-        "value": 1.8
+        "value": 2.4
       },
       {
         "period": "2026-04-01",
-        "value": 2.0
+        "value": 2.4
+      },
+      {
+        "period": "2026-07-01",
+        "value": 1.1
       }
     ],
     "ipca": [
@@ -1620,7 +1624,7 @@
       {
         "period": "2026-12-01",
         "value": 13.75,
-        "last_daily_date": "2026-12-02",
+        "last_daily_date": "2026-12-03",
         "partial": true
       }
     ],
@@ -3055,8 +3059,8 @@
       },
       {
         "period": "2026-12-01",
-        "value": 5.5686,
-        "last_daily_date": "2026-12-01",
+        "value": 5.5799,
+        "last_daily_date": "2026-12-02",
         "partial": true
       }
     ],
