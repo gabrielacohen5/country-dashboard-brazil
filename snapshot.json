@@ -1,6 +1,6 @@
 {
-  "refreshed_at": "2026-12-11T05:57:58.860812+00:00",
-  "as_of_date": "2026-12-11",
+  "refreshed_at": "2026-12-12T05:57:41.726641+00:00",
+  "as_of_date": "2026-12-12",
   "series": {
     "gdp": [
       {
@@ -760,6 +760,10 @@
       {
         "period": "2026-10-01",
         "value": 4.63
+      },
+      {
+        "period": "2026-11-01",
+        "value": 4.82
       }
     ],
     "selic": [
@@ -1624,7 +1628,7 @@
       {
         "period": "2026-12-01",
         "value": 13.75,
-        "last_daily_date": "2026-12-11",
+        "last_daily_date": "2026-12-12",
         "partial": true
       }
     ],
@@ -3059,8 +3063,8 @@
       },
       {
         "period": "2026-12-01",
-        "value": 5.665325,
-        "last_daily_date": "2026-12-10",
+        "value": 5.6737,
+        "last_daily_date": "2026-12-11",
         "partial": true
       }
     ],
