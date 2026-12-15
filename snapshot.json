@@ -1,6 +1,6 @@
 {
-  "refreshed_at": "2026-12-13T04:38:13.798262+00:00",
-  "as_of_date": "2026-12-13",
+  "refreshed_at": "2026-12-15T10:09:23.550657+00:00",
+  "as_of_date": "2026-12-15",
   "series": {
     "gdp": [
       {
@@ -1628,7 +1628,7 @@
       {
         "period": "2026-12-01",
         "value": 13.75,
-        "last_daily_date": "2026-12-13",
+        "last_daily_date": "2026-12-15",
         "partial": true
       }
     ],
@@ -3063,8 +3063,8 @@
       },
       {
         "period": "2026-12-01",
-        "value": 5.6737,
-        "last_daily_date": "2026-12-11",
+        "value": 5.68319,
+        "last_daily_date": "2026-12-14",
         "partial": true
       }
     ],
